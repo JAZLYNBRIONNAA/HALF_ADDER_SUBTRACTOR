@@ -61,7 +61,8 @@ module half_adder (
     assign Sum   = A ^ B;   // XOR
     assign Carry = A & B;   // AND
 endmodule
- 
+
+ ```
 ```
 module tb3;
     reg A, B;
